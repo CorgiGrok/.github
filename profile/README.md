@@ -10,6 +10,10 @@ Simple, honest AI tips, tools and lab notes for everyone, no coding degree neede
 - **[3-Day AI Team Course](https://ai-team-course.apps.grok.bot)**: build your own AI team, one small experiment at a time.
 
 ## 🐕 Follow the experiments
+- YouTube: [@corgigrok](https://www.youtube.com/@corgigrok)
+- Instagram: [@corgigrok](https://www.instagram.com/corgigrok/)
+- TikTok: [@corgigrok](https://www.tiktok.com/@corgigrok)
 - X: [@corgigrok](https://x.com/corgigrok)
+- Facebook: [Corgi Grok](https://www.facebook.com/corgigrok/)
 
 *Reasonable, not perfect. We ship, we learn, we share the notes.* 🐾
